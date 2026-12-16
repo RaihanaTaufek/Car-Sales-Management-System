@@ -4,8 +4,8 @@ Tell the reader (someone who does not know anything about this project)
 all they need to know. The comments should usually include at least:
 ------------------------------------------------------------------------
 
-PROJECT TITLE:
-PURPOSE OF PROJECT:
+PROJECT TITLE: Car Sales Management System
+PURPOSE OF PROJECT: Group project for semester 2
 VERSION or DATE:
 HOW TO START THIS PROJECT:
 AUTHORS:
