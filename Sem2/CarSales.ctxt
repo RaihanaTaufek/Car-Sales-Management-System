@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=CarSales
+comment1.params=c
+comment1.target=CarSales(int)
+comment10.params=n
+comment10.target=void\ upgradeInventory(int)
+comment11.params=
+comment11.target=int\ getCount()
+comment12.params=i
+comment12.target=Car\ getCar(int)
+comment2.params=c
+comment2.target=void\ addNewCar(Car)
+comment3.params=id
+comment3.target=void\ removeCar(java.lang.String)
+comment4.params=
+comment4.target=void\ displayAllCars()
+comment5.params=p1\ p2
+comment5.target=void\ searchByPriceRange(double,\ double)
+comment6.params=sb
+comment6.target=void\ searchByBrand(java.lang.String)
+comment7.params=id
+comment7.target=void\ processSale(java.lang.String)
+comment8.params=id\ b\ m\ c\ bP\ n
+comment8.target=void\ updateCarDetails(java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.Double,\ int)
+comment9.params=
+comment9.target=void\ checkInventory()
+numComments=13

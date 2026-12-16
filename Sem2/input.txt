@@ -1,0 +1,7 @@
+IMP002;Lamborghini;Huracan;Yellow;1150000.0;false
+IMP003;Porsche;911 Carrera;White;950000.0;true
+IMP005;Ford;Mustang GT;Blue;450000.0;true
+IMP007;BMW;M4 Competition;Black;680000.0;true
+IMP011;Porsche;Cayenne;Red;750000.0;false
+IMP012;Ferrari;488;Blue;760000.0;false
+IMP1002;FERRARI;F1;BLUE;2000000.0;false
